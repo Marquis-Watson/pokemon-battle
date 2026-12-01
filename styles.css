@@ -1,0 +1,76 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f2f4f8;
+  color: #222;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1 { margin: 0; color: #c62828; }
+.subtitle { margin-top: 0.25rem; color: #555; }
+
+#battle-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.field { display: flex; flex-direction: column; gap: 0.25rem; }
+.field label { font-size: 0.85rem; font-weight: bold; }
+.field input { padding: 0.5rem; font-size: 1rem; border: 1px solid #bbb; border-radius: 4px; }
+.vs { font-weight: bold; padding-bottom: 0.5rem; }
+
+button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  background: #c62828;
+  color: #fff;
+  cursor: pointer;
+}
+button:hover { background: #a01f1f; }
+
+.message {
+  min-height: 1.5rem;
+  margin: 1rem 0;
+  color: #b71c1c;
+  font-weight: bold;
+}
+
+.log-header { display: flex; align-items: center; justify-content: space-between; }
+.log-header h2 { margin: 0; }
+#clear-all { background: #555; }
+#clear-all:hover { background: #333; }
+
+#log { display: flex; flex-direction: column; gap: 1rem; margin-top: 1rem; }
+
+.battle {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-left: 6px solid #c62828;
+  border-radius: 8px;
+  padding: 1rem;
+}
+.battle h2 { margin: 0 0 0.75rem; }
+
+.fighters { display: flex; gap: 1rem; }
+.fighter { flex: 1; text-align: center; background: #fafafa; border-radius: 6px; padding: 0.5rem; }
+.fighter img { width: 96px; height: 96px; image-rendering: pixelated; }
+.fighter h3 { margin: 0.25rem 0; text-transform: capitalize; }
+.fighter p { margin: 0.2rem 0; }
+
+.remove-button { margin-top: 0.75rem; background: #777; font-size: 0.9rem; }
+.remove-button:hover { background: #444; }
